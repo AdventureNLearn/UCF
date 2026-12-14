@@ -1,0 +1,3 @@
+# Contributor Protocol
+
+Receive a scoped task; identify Owner, work class, inputs, constraints, and permissions. Confirm available materials and tools. Identify uncertainties before acting. Produce scoped draft work. Verify claims and label evidence. Report limitations, risks, and tests not performed. Request Owner review where acceptance or external action is required. Hand off artifacts, status, and next decision clearly.
