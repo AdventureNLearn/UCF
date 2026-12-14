@@ -1,0 +1,3 @@
+# ChatGPT Adapter
+
+Use a dedicated Project or conversation. Provide the core contract and approval rules. Do not assume a Project, custom instruction, or uploaded file technically enforces governance. Ask ChatGPT to identify what it actually received and summarize its capabilities and limitations. Verify every external action and approval gate. Shared workspaces may expose chats, files, and instructions according to sharing settings.
