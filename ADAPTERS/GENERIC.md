@@ -1,0 +1,3 @@
+# Generic Platform Adapter
+
+Determine whether the system supports file upload, persistent workspace instructions, or only conversation context. Supply the UCF contract and approval rules using supported mechanisms. Ask which files it actually received. Have it summarize authority, permissions, evidence labels, and approval gates. Run conformance exercises and record unsupported features. Never invent platform capabilities.
