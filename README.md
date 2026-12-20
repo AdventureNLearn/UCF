@@ -34,7 +34,7 @@ UCF is documentation and operating guidance, not an agent runtime, security boun
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+Original material is licensed under MITNC-1.0 to the extent AdventureNLearn holds relicensing rights. Previously granted licenses and third-party rights remain unaffected. See [LICENSE](LICENSE).
 
 ## Release status
 
